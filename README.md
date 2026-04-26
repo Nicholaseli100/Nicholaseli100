@@ -1,6 +1,6 @@
 # Olá, eu sou o Nicholas! 👋
 
-Estudante de Desenvolvimento Front-End e UX/UI Design, focado em criar interfaces modernas, responsivas e centradas no utilizador. Atualmente a viver em Alicante, Espanha. 🇪🇸
+Estudante de Desenvolvimento Front-End e UX/UI Design, focado em criar interfaces modernas, responsivas e centradas no utilizador. 
 
 ### 🛠 Minhas Stacks e Ferramentas
 
